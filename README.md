@@ -1,5 +1,6 @@
-## A melhor forma de prever o futuro é cria-lo 
+## A melhor forma de prever o futuro é criá-lo
 
+```text
              .---.
             /     \
             \.@-@./
@@ -8,7 +9,13 @@
           | \     )|_
          /`\_`>  <_/ \
          \__/'---'\__/
-              
-## Contato
+```
 
-- Email: igoregulak@gmail.com
+Programo de dia, invento projeto aleatório de madrugada e
+finjo que o café conta como hidratação.
+
+### Contato
+
+- Email: abelhashopping@gmail.com
+
+---
