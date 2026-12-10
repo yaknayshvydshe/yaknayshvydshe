@@ -21,8 +21,19 @@ finjo que o café conta como hidratação.
 
 ### Projetos
 
-- **[newtenistore.com.br](https://newtenistore.com.br)** — v1.0 (release-production) · 10/12/2026 · MIT
-- **[abelhanobalcao.com.br](https://abelhanobalcao.com.br)** — v1.0 (alpha-test) · 10/12/2026 · AGPLv3
+- **[newtenistore.com.br](https://newtenistore.com.br)** — v1.0 (release-production) · 10/12/2026 · [MIT](LICENSES/MIT.txt)
+- **[abelhanobalcao.com.br](https://abelhanobalcao.com.br)** — v1.0 (alpha-test) · 10/12/2026 · [AGPLv3](LICENSES/AGPLv3.txt)
+
+### Licença
+
+Este repositório é software livre, distribuído sob a
+**GNU Affero General Public License v3.0** — veja [LICENSE](LICENSE).
+
+| Escopo | Licença | Texto |
+| --- | --- | --- |
+| Este repositório | AGPL-3.0 | [LICENSE](LICENSE) |
+| newtenistore.com.br | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |
+| abelhanobalcao.com.br | AGPL-3.0 | [LICENSES/AGPLv3.txt](LICENSES/AGPLv3.txt) |
 
 ### Contato
 
