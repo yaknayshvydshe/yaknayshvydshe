@@ -21,12 +21,12 @@ finjo que o café conta como hidratação.
 
 ### Licença
 
-Este repositório é software livre, distribuído sob a
+YAKNAYSHVYDSHE é software livre, distribuído sob a
 **MIT License** — veja [LICENSE](LICENSE).
 
 | Escopo | Licença | Texto |
 | --- | --- | --- |
-| Este repositório | MIT | [LICENSE](LICENSE) |
+| YAKNAYSHVYDSHE | MIT | [LICENSE](LICENSE) |
 | newtenistore.com.br | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |
 | abelhanobalcao.com.br | AGPL-3.0 | [LICENSES/AGPLv3.txt](LICENSES/AGPLv3.txt) |
 
