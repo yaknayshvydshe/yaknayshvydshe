@@ -21,8 +21,8 @@ finjo que o café conta como hidratação.
 
 ### Projetos
 
-- **[newtenistore.com.br](https://newtenistore.com.br)** — v1.0 (release-production) · 10/12/2026
-- **[abelhanobalcao.com.br](https://abelhanobalcao.com.br)** — v1.0 (alpha-test) · 10/12/2026
+- **[newtenistore.com.br](https://newtenistore.com.br)** — v1.0 (release-production) · 10/12/2026 · MIT
+- **[abelhanobalcao.com.br](https://abelhanobalcao.com.br)** — v1.0 (alpha-test) · 10/12/2026 · AGPLv3
 
 ### Contato
 
