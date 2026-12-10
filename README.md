@@ -1,4 +1,7 @@
-## A melhor forma de prever o futuro é criá-lo
+# A melhor forma de prever o futuro é criá-lo
+
+<details>
+<summary>ASCII art</summary>
 
 ```text
              .---.
@@ -11,11 +14,18 @@
          \__/'---'\__/
 ```
 
+</details>
+
 Programo de dia, invento projeto aleatório de madrugada e
 finjo que o café conta como hidratação.
 
+### Projetos
+
+- **[newtenistore.com.br](https://newtenistore.com.br)** — v1.0 (release-production) · 10/12/2026
+- **[abelhanobalcao.com.br](https://abelhanobalcao.com.br)** — v1.0 (alpha-test) · 10/12/2026
+
 ### Contato
 
-- Email: abelhashopping@gmail.com
+- Email: abelhashopping [at] gmail [dot] com
 
 ---
