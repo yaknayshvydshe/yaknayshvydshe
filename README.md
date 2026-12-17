@@ -16,8 +16,8 @@ finjo que o café conta como hidratação.
 
 ### Projetos
 
-- **[newtenistore.com.br](https://newtenistore.com.br)** — v1.0 (release-production) · 10/12/2026 · [MIT](LICENSES/MIT.txt)
-- **[abelhanobalcao.com.br](https://abelhanobalcao.com.br)** — v0.1.0 (alpha-test) · 10/12/2026 · [AGPLv3](LICENSES/AGPLv3.txt)
+- **[newtenistore.com.br](https://newtenistore.com.br)** — v1.0 (release-production) · 17/12/2026 · [MIT](LICENSES/MIT.txt)
+- **[abelhanobalcao.com.br](https://abelhanobalcao.com.br)** — v1.0 (release-production) · 17/12/2026 · [MIT](LICENSES/MIT.txt)
 
 ### Licença
 
@@ -28,7 +28,7 @@ YAKNAYSHVYDSHE é software livre, distribuído sob a
 | --- | --- | --- |
 | YAKNAYSHVYDSHE | MIT | [LICENSE](LICENSE) |
 | newtenistore.com.br | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |
-| abelhanobalcao.com.br | AGPL-3.0 | [LICENSES/AGPLv3.txt](LICENSES/AGPLv3.txt) |
+| abelhanobalcao.com.br | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |
 
 ### Contato
 
